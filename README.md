@@ -18,3 +18,7 @@ Infron’s vision is to make the world’s best AI as reliable, affordable, and 
 * [OSNIP: Breaking the Privacy-Utility-Efficiency Trilemma in LLM Inference via Obfuscated Semantic Null Space](https://arxiv.org/abs/2601.22752)
 * [SEAR: Schema-Based Evaluation and Routing for LLM Gateways](https://arxiv.org/abs/2603.26728)
 * [TraceWitness: Evidence-Grounded Evaluation of Chain-of-Thought Reconstructions](https://arxiv.org/abs/2612.05074)
+
+## Research & Projects
+### 2026
+* [tracewitness-evaluator - Score a reconstructed chain of thought (CoT)](https://github.com/C1ove-ai/tracewitness-evaluator)
